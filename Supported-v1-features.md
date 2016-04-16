@@ -10,7 +10,7 @@ This page details which ConfigGen v1 features are supported in ConfigGen v2.
 | - | `--machine-suffix` | **NO** | planned |
 | - | `--inhibit-write` | **NO** | planned |
 | - | `--write-unchanged` | **NO** | planned |
-| NAnt build task | -  | **NO** | deprecated and won't be supported |
+| NAnt build task | -  | **NO** | no support planned |
 
 ## Settings
 | Feature | Sub-feature | Supported | Notes |
