@@ -25,8 +25,8 @@ This page details which ConfigGen v1 features are supported in ConfigGen v2.
 | Feature | Sub-feature | Supported | Notes |
 | --- | --- | --- | --- |
 | .xml file support | basic templating | **YES** | - |
-| - | applyWhen attribute | **YES** | in development |
-| - | Apply When/ElseWhen/Else elements | **YES** | in development |
+| - | applyWhen attribute | **YES** | - |
+| - | Apply When/ElseWhen/Else elements | **YES** | - |
 | - | RemoveAttributeFromParent element | **NO** | planned |
 | - | `--pretty-print` | **NO** | planned |
 | - | `--remove-root-element` | **NO** | planned |
