@@ -3,8 +3,8 @@ This page details which ConfigGen v1 features are supported in ConfigGen v2.
 ## Runners
 | Feature | Sub-feature | Supported | Notes |
 | --- | --- | --- | --- |
-| Console app | basic console runner  | **NO** | planned |
-| - | `--error-on-warnings` | **NO** | planned |
+| Console app | basic console runner  | **YES** | as of v2.0.5-beta - looks messy |
+| - | `--error-on-warnings` | **YES** | as of v2.0.5-beta |
 | - | `--error-on-file-changed` | **NO** | planned |
 | - | `--flat-output` | **NO** | planned |
 | - | `--machine-suffix` | **NO** | planned |
@@ -15,11 +15,11 @@ This page details which ConfigGen v1 features are supported in ConfigGen v2.
 ## Settings
 | Feature | Sub-feature | Supported | Notes |
 | --- | --- | --- | --- |
-| .csv file support | - | **NO** | planned |
-| .xls / .xlsx file support | - | **NO** | planned |
-| Filtering | `--local-only` | **NO** | planned |
-| - | `--generate-specified-only` | **NO** | planned |
-| - | `--filter-machines-regex` | **NO** | planned |
+| .csv file support | - | **YES** | as of v2.0.5-beta |
+| .xls / .xlsx file support | - | **YES** | as of v2.0.5-beta |
+| Filtering | `--local-only` | **YES** | as of v2.0.5-beta |
+| - | `--generate-specified-only` | **YES** | as of v2.0.5-beta |
+| - | `--filter-machines-regex` | **YES** | as of v2.0.5-beta |
 
 ## Templating
 | Feature | Sub-feature | Supported | Notes |
@@ -28,5 +28,5 @@ This page details which ConfigGen v1 features are supported in ConfigGen v2.
 | - | applyWhen attribute | **YES** | - |
 | - | Apply When/ElseWhen/Else elements | **YES** | - |
 | - | RemoveAttributeFromParent element | **NO** | planned |
-| - | `--pretty-print` | **NO** | planned |
+| - | `--pretty-print` | **YES** | as of v2.0.5-beta |
 | - | `--remove-root-element` | **NO** | planned |
