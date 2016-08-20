@@ -3,10 +3,11 @@ This page details which ConfigGen v1 features are supported in ConfigGen v2.
 ## Runners
 | Feature | Sub-feature | Supported | Notes |
 | --- | --- | --- | --- |
-| Console app | basic console runner  | **YES** | as of v2.0.5-beta - looks messy |
+| Console app | basic console runner  | **YES** | as of v2.0.5-beta |
 | - | `--error-on-warnings` | **YES** | as of v2.0.5-beta |
 | - | `--error-on-file-changed` | **NO** | planned |
 | - | `--flat-output` | **NO** | planned |
+| - | `--output-directory` | **YES** | as of v2.0.7-beta|
 | - | `--machine-suffix` | **NO** | planned |
 | - | `--inhibit-write` | **NO** | planned |
 | - | `--write-unchanged` | **NO** | planned |
