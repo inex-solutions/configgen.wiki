@@ -16,6 +16,7 @@ This page details which ConfigGen v1 features are supported in ConfigGen v2.
 ## Settings
 | Feature | Sub-feature | Supported | Notes |
 | --- | --- | --- | --- |
+| .xml file support | - | **YES** | as of v2.0.5-beta |
 | .csv file support | - | **YES** | as of v2.0.5-beta |
 | .xls / .xlsx file support | - | **YES** | as of v2.0.5-beta |
 | Filtering | `--local-only` | **YES** | as of v2.0.5-beta |
