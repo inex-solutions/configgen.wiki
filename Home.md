@@ -74,3 +74,10 @@ For example, the ProdServer configuration file will contain:
       </appSettings>
     </configuration>
 
+## More Information
+ConfigGen allows templates to be authored in several different file formats. More advanced examples of these support changes to the structure of your configuration files depending on the values in the configuration settings spreadsheet.
+
+Configuration settings files can also be supplied in several different file formats.
+
+There are also filtering options to control which configurations are generated from a spreadsheet, output options to control how files are written out, and a variety of other options too.
+
