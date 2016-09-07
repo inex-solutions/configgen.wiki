@@ -24,6 +24,12 @@ ConfigGen warns if any inconsistencies are found between the template file and t
 ## How it works
 
 ### Template file
+In order to generate files with CongifGen you will need a template. This forms the basis of the files to be generated.
+
+Template files can be written as either xml, or razor. More information can be found [here]((https://github.com/inex-solutions/configgen/wiki/templates).
+
+Below is a simple example of an xml template file:
+
     <?xml version="1.0" encoding="utf-8"?>
     <configuration>
       <appSettings>
@@ -31,6 +37,7 @@ ConfigGen warns if any inconsistencies are found between the template file and t
         <add key="LogLevel" value="[%LogLevel%]" />
       </appSettings>
     </configuration>
+
 
 ### Settings spreadsheet 
 
