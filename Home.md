@@ -2,7 +2,7 @@
 
 This version of ConfigGen is a re-write of the original [ConfigGen](https://configgen.codeplex.com/).
 
-For the support status of ConfigGen v1 features, please see [Supported v1 features](/inex-solutions/configgen/wiki/configgen-v1-compatibility).
+For the support status of ConfigGen v1 features, please see [Supported v1 features](https://github.com/inex-solutions/configgen/wiki/configgen-v1-compatibility).
 
 ##ConfigGen 
 
@@ -77,9 +77,9 @@ For example, the ProdServer configuration file will contain:
     </configuration>
 
 ## More Information
-ConfigGen allows templates to be authored in [several different file formats] (/inex-solutions/configgen/wiki/template-files). More advanced examples of these support changes to the structure of your configuration files depending on the values in the configuration settings spreadsheet.
+ConfigGen allows templates to be authored in [several different file formats] (https://github.com/inex-solutions/configgen/wiki/template-files). More advanced examples of these support changes to the structure of your configuration files depending on the values in the configuration settings spreadsheet.
 
 Configuration settings files can also be supplied [in several different file formats] (inex-solutions/configgen/wiki/configuration-settings-files).
 
-There are also [filtering options] (/inex-solutions/configgen/wiki/filtering-options) to control which configurations are generated from a spreadsheet, [output options] (/inex-solutions/configgen/wiki/file-output-options) to control how files are written out, and a variety of other options too.
+There are also [filtering options] (https://github.com/inex-solutions/configgen/wiki/filtering-options) to control which configurations are generated from a spreadsheet, [output options] (https://github.com/inex-solutions/configgen/wiki/file-output-options) to control how files are written out, and a variety of other options too.
 
