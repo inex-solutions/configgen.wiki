@@ -40,7 +40,11 @@ Below is a simple example of an xml template file:
 
 
 ### Settings spreadsheet 
-Together with the template file, you will also need a configuration settings file. This is typically a spreadsheet or csv file, although a more sophistacated hierarchical xml format is also supported. For more information on settings file formats, see [here](https://github.com/inex-solutions/configgen/wiki/settings-files).
+Together with the template file, you will also need a configuration settings file. This is typically a spreadsheet or csv file, although a more sophistacated hierarchical xml format is also supported. 
+
+For more information on settings file formats, see [here](https://github.com/inex-solutions/configgen/wiki/settings-files).
+
+Below is a simple example of a settings spreadhseet file:
 
 | MachineName   | Environment | LogLevel |
 | ---           | ---         | ---      |
