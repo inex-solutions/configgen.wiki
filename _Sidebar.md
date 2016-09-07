@@ -14,6 +14,7 @@
 * [Filtering options] (/inex-solutions/configgen/wiki/filtering-options)
 
 [V1 Compatibility](/inex-solutions/configgen/wiki/configgen-v1-compatibility)
+
 [Release Notes](/inex-solutions/configgen/wiki/release-notes) 
 
 [Licensing](/inex-solutions/configgen/wiki/licensing) 
