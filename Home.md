@@ -14,3 +14,32 @@ Rather than having to manually maintain copies of files for each workstation, se
 
 At it simplest, the template file is your existing configuration file where the values that vary between machines are replaced with tokens, and the spreadsheet is a tabulated view of the value of these tokens for each machine. ConfigGen also allows the structure of the configuration file to vary between environments. 
 
+So why do you need it? Here are a few reasons:
+
+* You can see all the different configuration settings for all your environments and machines tabulated in a single spreadsheet
+* When your configuration file is changed, it only needs to be changed in one place.
+* The tabulated view makes it easy to spot missing configuration data for certain machines: no more deploying to UAT, only to find your app fails due to a config change that was applied to your dev boxes only.
+ConfigGen warns if any inconsistencies are found between the template file and the settings spreadsheet.
+
+## How it works
+
+### Template file
+    <?xml version="1.0" encoding="utf-8"?>
+    <configuration>
+      <appSettings>
+        <add key="Environment" value="[%Environment%]" />
+        <add key="LogLevel" value="[%LogLevel%]" />
+      </appSettings>
+    </configuration>
+
+### Settings spreadsheet 
+
+| MachineName   | Environment | LogLevel |
+| ---           | ---         | ---      |
+| DevServer     | DEV         | DEBUG    |
+| UatServer     | UAT         | INFO     |
+| ProdServer    | PROD        | INFO     |
+| | |
+| MyWorkstation | DEV         | DEBUG    |
+| | |
+| Default       | DEV         | DEBUG    |
