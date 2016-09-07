@@ -18,3 +18,5 @@
 [Release Notes](https://github.com/inex-solutions/configgen/wiki/release-notes) 
 
 [Licensing](https://github.com/inex-solutions/configgen/wiki/licensing) 
+
+[Third Party Libraries](https://github.com/inex-solutions/configgen/wiki/third-party-libraries) 
