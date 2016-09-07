@@ -22,6 +22,7 @@ So why do you need it? Here are a few reasons:
 ConfigGen warns if any inconsistencies are found between the template file and the settings spreadsheet.
 
 ## How it works
+To generate a configuration file, you simply execute ConfigGen, supplying both a template file and a configuration settings file. ConfigGen then generates configuration files for all the specified environments or machines.
 
 ### Template file
 In order to generate files with CongifGen you will need a template. This forms the basis of the files to be generated.
