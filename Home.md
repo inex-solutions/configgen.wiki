@@ -2,13 +2,13 @@ This version of ConfigGen is a re-write of the original [ConfigGen](https://conf
 
 For the support status of ConfigGen v1 features, please see [Supported v1 features](https://github.com/inex-solutions/configgen/wiki/Supported-v1-features).
 
-#ConfigGen 
+##ConfigGen 
 
 Welcome to ConfigGen - primarily a configuration file generator, but also a general templating engine.
 
-#Overview (or "why do I need ConfigGen?")
+##Overview (or "why do I need ConfigGen?")
 
-ConfigGen main aim is to relieve you from the tyranny of managing configurations files for all your environments and machines. 
+ConfigGen's main aim is to relieve you from the tyranny of managing configurations files for all your environments and machines. 
 
 Rather than having to manually maintain copies of files for each workstation, server, or environment, ConfigGen reduces the problem to a single template (the core of your configuration file) together with a configuration spreadsheet that contains the individual settings for each machine or environment.
 
