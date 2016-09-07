@@ -4,12 +4,12 @@
 
 [Documentation] (/inex-solutions/configgen/wiki/documentation)
 * [Template files] (/inex-solutions/configgen/wiki/template-files)
-  * [Xml template files] (/inex-solutions/configgen/wiki/template-files-xml)
-  * [Razor template files] (/inex-solutions/configgen/wiki/template-files-razor)
+  * [Xml template files] (/inex-solutions/configgen/wiki/xml-template-files)
+  * [Razor template files] (/inex-solutions/configgen/wiki/razor-template-files)
 * [Configuration settings files] (/inex-solutions/configgen/wiki/configuration-settings-files)
-  * [Excel settings files] (/inex-solutions/configgen/wiki/configuration-settings-files-excel)
-  * [Csv settings files] (/inex-solutions/configgen/wiki/configuration-settings-files-csv)
-  * [Xml settings files] (/inex-solutions/configgen/wiki/configuration-settings-files-xml)
+  * [Excel settings files] (/inex-solutions/configgen/wiki/excel-configuration-settings-files)
+  * [Csv settings files] (/inex-solutions/configgen/wiki/csv-configuration-settings-files)
+  * [Xml settings files] (/inex-solutions/configgen/wiki/xml-configuration-settings-files)
 * [File output options] (/inex-solutions/configgen/wiki/file-output-options)
 * [Filtering options] (/inex-solutions/configgen/wiki/filtering-options)
 
