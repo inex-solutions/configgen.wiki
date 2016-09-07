@@ -25,7 +25,7 @@ ConfigGen warns if any inconsistencies are found between the template file and t
 To generate a configuration file, you simply execute ConfigGen, supplying both a template file and a configuration settings file. ConfigGen then generates configuration files for all the specified environments or machines.
 
 ### Template file
-In order to generate files with CongifGen you will need a template. This forms the basis of the files to be generated.
+The template file forms the basis of the files to be generated.
 
 Template files can be written as either xml, or razor. More information can be found [here](https://github.com/inex-solutions/configgen/wiki/template-files).
 
@@ -41,7 +41,7 @@ Below is a simple example of an xml template file:
 
 
 ### Settings spreadsheet 
-Together with the template file, you will also need a configuration settings file. This is typically a spreadsheet or csv file, although a more sophistacated hierarchical xml format is also supported. 
+The configuration settings file contains the values for any tokens specified in the template. This is typically a spreadsheet or csv file, although a more sophisticated hierarchical xml format is also supported. 
 
 For more information on settings file formats, see [here](https://github.com/inex-solutions/configgen/wiki/settings-files).
 
