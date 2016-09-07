@@ -45,7 +45,7 @@ The configuration settings file contains the values for any tokens specified in 
 
 For more information on settings file formats, see [here](https://github.com/inex-solutions/configgen/wiki/settings-files).
 
-Below is a simple example of a settings spreadhseet file:
+Below is a simple example of a settings spreadsheet file:
 
 | MachineName   | Environment | LogLevel |
 | ---           | ---         | ---      |
@@ -56,3 +56,21 @@ Below is a simple example of a settings spreadhseet file:
 | MyWorkstation | DEV         | DEBUG    |
 | | |
 | Default       | DEV         | DEBUG    |
+
+### Running ConfigGen
+By saving the sample template file as an xml file, and configuration settings file above as an excel spreadsheet, you can invoke ConfigGen with
+
+    cfg.exe --template-file mytemplatefile.xml --settings-file mysettingsfile.xls
+
+This will generate 5 configuration files (one for each environment specified in the spreadsheet), each in their own sub-directory within a top-level directory named `Configs`.
+
+For example, the ProdServer configuration file will contain:
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <configuration>
+      <appSettings>
+        <add key="Environment" value="ProdServer" />
+        <add key="LogLevel" value="INFO" />
+      </appSettings>
+    </configuration>
+
