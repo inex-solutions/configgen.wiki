@@ -9,5 +9,6 @@ ConfigGen uses the following third party libraries:
 | [Machine.Specifications] (https://github.com/machine/machine.specifications) | Specification testing framework | [Custom / MS-PL] (https://github.com/machine/machine.specifications/blob/master/License.txt) |
 | [Net.Code CSV] (https://github.com/jhgbrt/Net.Code) | Used by CsvSettingsLoader | [ISC] (ISC license)
 | [Moq] (https://github.com/moq/moq4/wiki) | Mocking framework - used in tests | [BSD v3] (https://github.com/moq/moq4/blob/master/License.txt) |
+| UDE.CSharp] (http://code.google.com/p/ude/) | Encoding detector - used by templates and file writer | [Mozilla Public License Version 1.1 ] (https://www.mozilla.org/en-US/MPL/1.1/) |
 | [RazorEngine] (https://github.com/Antaris/RazorEngine) | Used by RazorTemplate | [Apache] (https://github.com/Antaris/RazorEngine/blob/master/LICENSE.md) | 
 
