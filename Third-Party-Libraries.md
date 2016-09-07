@@ -4,7 +4,7 @@ ConfigGen uses the following third party libraries:
 | ---  | ----------   | ----------     |
 | [Autofac] (https://autofac.org/) | IoC container - used throughout | [MIT] (https://github.com/autofac/Autofac/blob/develop/LICENSE) |
 | [ExcelDataReader] (https://exceldatareader.codeplex.com/) | Used by ExcelSettingsLoader | [MIT] (https://exceldatareader.codeplex.com/license) |
-| [JetBrains Annotations] (https://www.jetbrains.com/) | Code annotations - used throughout | [JetBrains License] (https://www.jetbrains.com/store/license.html) |
+| [JetBrains Annotations] (https://www.jetbrains.com/) | Code annotations - imported as source - used throughout | [MIT License] (hhttps://opensource.org/licenses/MIT) |
 | [log4net] (https://logging.apache.org/log4net/) | Logging framework - used throughout | [Apache License v2] (https://logging.apache.org/log4net/license.html) |
 | [Machine.Specifications] (https://github.com/machine/machine.specifications) | Specification testing framework | [Custom / MS-PL] (https://github.com/machine/machine.specifications/blob/master/License.txt) |
 | [Net.Code CSV] (https://github.com/jhgbrt/Net.Code) | Used by CsvSettingsLoader | [ISC] (ISC license)
