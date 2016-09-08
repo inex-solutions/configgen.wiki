@@ -42,7 +42,7 @@ These can be run through ConfigGen with the following command line:
 
     cfg.exe --template-file mytemplatefile.xml --settings-file mysettingsfile.xls
 
-which results in 5 files being generated (one for each environment specified in the spreadsheet), each in their own sub-directory within a top-level directory named `Configs`:
+which results in 5 files being generated (one for each environment specified in the spreadsheet), each in its own sub-directory within a top-level directory named `Configs`:
 
     Configs
       +- DevServer.xml
