@@ -14,8 +14,6 @@ ConfigGen's main aim is to relieve you from the tyranny of managing configuratio
 
 Rather than having to manually maintain copies of files for each workstation, server, or environment, ConfigGen reduces the problem to a single template (the core of your configuration file) together with a configuration spreadsheet that contains the individual settings for each machine or environment.
 
-At it simplest, the template file is your existing configuration file where the values that vary between machines are replaced with tokens, and the spreadsheet is a tabulated view of the value of these tokens for each machine. ConfigGen also allows the structure of the configuration file to vary between environments. 
-
 ### A simple example
 
 Here is a simple example of an xml template file:
