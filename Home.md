@@ -44,9 +44,16 @@ These can be run through ConfigGen with the following command line:
 
     cfg.exe --template-file mytemplatefile.xml --settings-file mysettingsfile.xls
 
-which generate 5 configuration files (one for each environment specified in the spreadsheet), each in their own sub-directory within a top-level directory named `Configs`.
+which results in 5 files being generated (one for each environment specified in the spreadsheet), each in their own sub-directory within a top-level directory named `Configs`:
 
-For example, the ProdServer configuration file will contain:
+Configs
+  |- DevServer.xml
+  |- UatServer.xml
+  |- ProdServer.xml
+  |- MyWorkstation.xml
+  |- Default.xml
+
+For example, the ProdServer.xml file will contain:
 
     <?xml version="1.0" encoding="utf-8"?>
     <configuration>
