@@ -53,7 +53,7 @@ which results in 5 files being generated (one for each environment specified in 
       +- MyWorkstation.xml
       +- Default.xml
 
-Each file will have had it's tokens ([%Environment%] and [%LogLevel%] in the example above) replaced with the relevant value from the settings spreadsheet.
+Each file will have had it's tokens (`[%Environment%]` and `[%LogLevel%]` in the example above) replaced with the relevant value from the settings spreadsheet.
 
 For example, the ProdServer.xml file will contain:
 
