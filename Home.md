@@ -16,7 +16,7 @@ Rather than having to manually maintain copies of files for each workstation, se
 
 ### A simple example
 
-Here is a simple example of an xml template file:
+Here is a simple example of an xml template file (mytemplatefile.xml):
 
     <?xml version="1.0" encoding="utf-8"?>
     <configuration>
@@ -26,7 +26,7 @@ Here is a simple example of an xml template file:
       </appSettings>
     </configuration>
 
-and here is a simple example of a settings spreadsheet file:
+and here is a simple example of a settings spreadsheet file (mysettingsfile.xls):
 
 | MachineName   | Environment | LogLevel |
 | ---           | ---         | ---      |
