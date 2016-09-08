@@ -46,12 +46,12 @@ These can be run through ConfigGen with the following command line:
 
 which results in 5 files being generated (one for each environment specified in the spreadsheet), each in their own sub-directory within a top-level directory named `Configs`:
 
-Configs
-  |- DevServer.xml
-  |- UatServer.xml
-  |- ProdServer.xml
-  |- MyWorkstation.xml
-  |- Default.xml
+    Configs
+      +- DevServer.xml
+      +- UatServer.xml
+      +- ProdServer.xml
+      +- MyWorkstation.xml
+      +- Default.xml
 
 For example, the ProdServer.xml file will contain:
 
