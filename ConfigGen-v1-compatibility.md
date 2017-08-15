@@ -5,11 +5,11 @@ This page details which ConfigGen v1 features are supported in ConfigGen v2.
 | --- | --- | --- | --- |
 | Console app | basic console runner  | **YES** | as of v2.0.5-beta |
 | - | `--error-on-warnings` | **YES** | as of v2.0.5-beta |
-| - | `--error-on-file-changed` | **YES** | as of v2.0.16-beta |
+| - | `--error-on-file-changed` | **YES** | as of v2.0.20-beta |
 | - | `--flat-output` | **NO** | planned |
 | - | `--output-directory` | **YES** | as of v2.0.7-beta|
 | - | `--machine-suffix` | **NO** | planned |
-| - | `--inhibit-write` | **YES** |  as of v2.0.16-beta |
+| - | `--inhibit-write` | **YES** |  as of v2.0.20-beta |
 | - | `--write-unchanged` | **NO** | planned |
 | NAnt build task | -  | **NO** | no support planned |
 
