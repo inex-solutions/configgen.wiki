@@ -1,3 +1,6 @@
+### v2.0.16-beta (29/07/2017)
+* Fix issue #4: "ExitCode = Success if errors found during generation"
+
 ### v2.0.13-beta (08/09/2016)
 * RazorTemplate now uses [RazorEngine] (https://github.com/Antaris/RazorEngine) internally. This fixes [Issue #1 - RazorTemplate does not support writing attributes with Razor content] (https://github.com/inex-solutions/configgen/issues/1)  
 * PrettyPrint preferences renamed to XmlPrettyPrint
