@@ -1,3 +1,8 @@
+### v2.0.20-beta (15/08/2017)
+* Fix issue #5: "When using the --filename-setting preference, the specified setting is not considered to have been 'used'"
+* Added --error-on-file-changed support
+* Added --inhibit-write support
+
 ### v2.0.16-beta (29/07/2017)
 * Fix issue #4: "ExitCode = Success if errors found during generation"
 
