@@ -1,3 +1,7 @@
+### v2.0.21-beta (15/08/2017)
+* Fix: preferences not being honoured from spreadsheet worksheet
+* Fix: inconsistent version number being reported by cfg.exe
+
 ### v2.0.20-beta (15/08/2017)
 * Fix issue #5: "When using the --filename-setting preference, the specified setting is not considered to have been 'used'"
 * Added --error-on-file-changed support
